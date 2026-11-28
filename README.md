@@ -1,6 +1,6 @@
 # ukvm
 
-A silly, vibe-coded KVM experiment (USB keyboard/mouse to another host via UDC (`/sys/class/udc`) or USB-IP over Thunderbolt networking. See AI generated docs below.
+A silly, vibe-coded KVM experiment: USB keyboard/mouse from a Linux system to another host via UDC (`/sys/class/udc`) or USB-IP over Thunderbolt networking. See AI generated docs below.
 It works, but it's really just an experiment in early stage. Unsupported & use at your own risk.
 
 -------------------------------
